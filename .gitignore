@@ -1,0 +1,27 @@
+# Vivado
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.ltx
+.Xil/
+
+# Vitis
+*.elf
+*.o
+*.d
+workspace/
+Debug/
+Release/
+
+# Système
+.DS_Store
+Thumbs.db
+*~
